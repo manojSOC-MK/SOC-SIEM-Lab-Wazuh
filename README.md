@@ -142,4 +142,4 @@ SOC-SIEM-Lab-Wazuh/
 ## 📬 Connect With Me
 
 - 💼 LinkedIn: [Manoj Kumar Yadav](https://www.linkedin.com/in/manoj-kumar-yadav-cyberseurity)
-- 🐙 GitHub: [github.com/Manoj-Root](https://github.com/Manoj-Root)
+- 🐙 GitHub: [github.com/Manoj-Root](https://github.com/manojSOC-MK)
